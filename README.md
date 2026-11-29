@@ -27,9 +27,9 @@ Evaluated on a stratified 20% holdout test set (4,000 borrower profiles out of 2
 
 | Model | Accuracy | ROC-AUC | Role |
 | :--- | :---: | :---: | :--- |
-| **XGBoost** | **~95.2%** | **~0.988** | Primary non-linear classifier |
-| **Random Forest** | ~94.1% | ~0.983 | Bagging ensemble baseline |
-| **Logistic Regression** | ~91.8% | ~0.972 | Regularized linear baseline |
+| **XGBoost** | **~96.92%** | **~0.9952** | Primary non-linear classifier |
+| **Random Forest** | ~96.73% | ~0.9931 | Bagging ensemble baseline |
+| **Logistic Regression** | ~97.28% | ~0.996 | Regularized linear baseline |
 
 ---
 
